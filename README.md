@@ -1,6 +1,6 @@
 # SecureVault
 
-**Applied Cryptography · RSA Optimization 
+**Applied Cryptography · RSA Optimization**
 
 SecureVault is an experimental cryptographic system built to explore the mathematics, computational performance, and security properties of public-key encryption.
 
